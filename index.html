@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" type="text/css" />
+    <title>Weathery Web</title>
+  </head>
+  <body>
+    <!-- Your code begins here -->
+    <div class="main" id="main">
+      <div class="card" id="card">
+        <h2>Weathery Web</h2>
+        <div class="input">
+          <input
+            type="text"
+            name="weather"
+            id="weather-input"
+            placeholder="Enter any city name"
+            onclick="clearInput()"
+          />
+          <button id="search" onclick="apiHandler()">Search</button>
+        </div>
+        <h3 class="title" id="weather-name"></h3>
+        <h1 class="temp" id="temp-display"></h1>
+        <p>
+          <span class="sky" id="sky">
+        </p>
+      </div>
+    </div>
+    <!-- Your code ends here -->
+    <script src="script.js"></script>
+  </body>
+</html>
